@@ -11,7 +11,6 @@
 | ![코드 카드](docs/screenshots/guitar-03-chord-cards.png) | Chord Cards: 코드 유형별 카드 연습 |
 | ![스케일 지판](docs/screenshots/guitar-04-scale-fretboard.png) | 스케일: 키와 스케일별 지판 위치 |
 | ![메트로놈](docs/screenshots/guitar-05-metronome.png) | 메트로놈: BPM과 박자 설정 |
-| ![모바일 스케일](docs/screenshots/guitar-06-mobile-scale.png) | 모바일 세로 화면의 스케일 화면 |
 
 ---
 
